@@ -52,7 +52,6 @@ BADGE_SECTIONS: list[dict] = [
             {"name": "Overseas Bar", "device": "x9"},
             {"name": "Service Stripe", "device": "x4"},
             {"name": "Queens Dedication Medal", "device": "-"},
-            {"name": "British Skill at Arms Badge", "device": "-"},
         ],
     },
 ]
