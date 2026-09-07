@@ -94,10 +94,15 @@
     "army overseas service": "https://upload.wikimedia.org/wikipedia/commons/6/62/Army_Overseas_Service_Ribbon.svg",
     "nato non-article 5": "https://upload.wikimedia.org/wikipedia/commons/0/09/NATO_Medal_ribbon_%28Non-Article_5%29.svg",
     "nato article 5": "https://upload.wikimedia.org/wikipedia/commons/f/f5/NATO_Medal_ribbon_%28Article_5%29.svg",
-    "southwest asia service": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Southwest_Asia_Service_Medal_ribbon_%281991%E2%80%932016%29.svg"
+    "southwest asia service": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Southwest_Asia_Service_Medal_ribbon_%281991%E2%80%932016%29.svg",
+    "humanitarian aid": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Humanitarian_Service_Medal_ribbon.svg/1920px-Humanitarian_Service_Medal_ribbon.svg.png",
+    "humanitarian service": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Humanitarian_Service_Medal_ribbon.svg/1920px-Humanitarian_Service_Medal_ribbon.svg.png",
+    "humanitarian service medal": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Humanitarian_Service_Medal_ribbon.svg/1920px-Humanitarian_Service_Medal_ribbon.svg.png"
   },
   "foreign": {
     "queens dedication medal": "https://upload.wikimedia.org/wikipedia/commons/a/af/UK_Queen_EII_Coronation_Medal_ribbon.svg",
+    "british skill at arms badge": "https://www.militarymart.co.uk/cdn/shop/files/skill-at-arms-colour-militarymart.png",
+    "skill at arms badge": "https://www.militarymart.co.uk/cdn/shop/files/skill-at-arms-colour-militarymart.png",
     "combat readiness medal": "https://upload.wikimedia.org/wikipedia/commons/4/44/Combat_Readiness_Medal_ribbon.svg",
     "chief's fifty marksmanship badge": "https://upload.wikimedia.org/wikipedia/commons/d/de/Chiefs_50_Marksmanship_Badge.png",
     "air battle manager badge": "https://upload.wikimedia.org/wikipedia/commons/9/9c/USAF_-_Occupational_Badge_-_Air_Battle_Manager.svg",
