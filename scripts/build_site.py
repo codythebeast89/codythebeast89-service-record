@@ -26,7 +26,7 @@ INDEX_PATH = DOCS_DIR / "index.html"
 BADGE_SECTIONS: list[dict] = [
     {
         "group": "Group 1",
-        "items": [{"name": "Master Combat Action Badge", "device": "3rd Award"}],
+        "items": [{"name": "Master Combat Action Badge", "device": "4th Award"}],
     },
     {
         "group": "Group 2",
@@ -37,12 +37,17 @@ BADGE_SECTIONS: list[dict] = [
         "items": [{"name": "Aviator Badge", "device": "Basic"}],
     },
     {
+        "group": "Group 4",
+        "items": [{"name": "Army Parachutist Badge", "device": "Basic"}],
+    },
+    {
         "group": "Group 5",
         "items": [{"name": "Driver and Mechanic Badges", "device": "Driver T, W & Operator"}],
     },
     {
         "group": "Special",
         "items": [
+            {"name": "Army Instructor Identification Badge", "device": "Basic"},
             {"name": "Master Gunner Identification Badge", "device": "Master"},
             {
                 "name": "Combat Service Identification Badge",
@@ -50,8 +55,9 @@ BADGE_SECTIONS: list[dict] = [
             },
             {"name": "Sapper Tab", "device": "-"},
             {"name": "Overseas Bar", "device": "x9"},
-            {"name": "Service Stripe", "device": "x4"},
+            {"name": "Service Stripe", "device": "x5"},
             {"name": "Queens Dedication Medal", "device": "-"},
+            {"name": "Armed Forces of the Philippines Airborne Badge", "device": "-"},
         ],
     },
 ]
